@@ -15,4 +15,4 @@ langgraph-checkpoint-sqlite
 duckduckgo-search
 pydantic
 pandas
-
+ddgs
